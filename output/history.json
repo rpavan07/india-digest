@@ -384,5 +384,29 @@
    "Puducherry": 1,
    "West Bengal": 1
   }
+ },
+ "2026-11-29": {
+  "headlines": 400,
+  "untagged": 317,
+  "per_state": {
+   "Maharashtra": 7,
+   "Punjab": 4,
+   "Jammu & Kashmir": 14,
+   "Tamil Nadu": 4,
+   "Jharkhand": 11,
+   "West Bengal": 2,
+   "Delhi": 18,
+   "Kerala": 6,
+   "Haryana": 4,
+   "Karnataka": 5,
+   "Bihar": 5,
+   "Chhattisgarh": 1,
+   "Odisha": 2,
+   "Telangana": 1,
+   "Gujarat": 2,
+   "Assam": 1,
+   "Uttarakhand": 1,
+   "Nagaland": 1
+  }
  }
 }
