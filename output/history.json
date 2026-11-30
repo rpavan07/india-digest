@@ -408,5 +408,30 @@
    "Uttarakhand": 1,
    "Nagaland": 1
   }
+ },
+ "2026-11-30": {
+  "headlines": 405,
+  "untagged": 327,
+  "per_state": {
+   "Arunachal Pradesh": 2,
+   "Madhya Pradesh": 3,
+   "Delhi": 14,
+   "Telangana": 5,
+   "Karnataka": 9,
+   "Gujarat": 4,
+   "Jammu & Kashmir": 12,
+   "Jharkhand": 7,
+   "Kerala": 7,
+   "Punjab": 3,
+   "Tamil Nadu": 4,
+   "Chhattisgarh": 1,
+   "Nagaland": 2,
+   "Maharashtra": 2,
+   "Haryana": 3,
+   "Bihar": 1,
+   "West Bengal": 1,
+   "Odisha": 1,
+   "Manipur": 1
+  }
  }
 }
