@@ -433,5 +433,34 @@
    "Odisha": 1,
    "Manipur": 1
   }
+ },
+ "2026-12-01": {
+  "headlines": 446,
+  "untagged": 362,
+  "per_state": {
+   "Nagaland": 7,
+   "Jammu & Kashmir": 13,
+   "Delhi": 13,
+   "Kerala": 9,
+   "Maharashtra": 4,
+   "Madhya Pradesh": 7,
+   "Rajasthan": 7,
+   "Chhattisgarh": 1,
+   "Telangana": 5,
+   "Odisha": 4,
+   "Manipur": 1,
+   "Punjab": 1,
+   "Tamil Nadu": 2,
+   "Karnataka": 1,
+   "Goa": 1,
+   "Bihar": 4,
+   "Gujarat": 2,
+   "Assam": 1,
+   "Arunachal Pradesh": 3,
+   "Uttar Pradesh": 1,
+   "Jharkhand": 2,
+   "Mizoram": 1,
+   "West Bengal": 1
+  }
  }
 }
