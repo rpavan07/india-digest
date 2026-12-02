@@ -462,5 +462,27 @@
    "Mizoram": 1,
    "West Bengal": 1
   }
+ },
+ "2026-12-03": {
+  "headlines": 439,
+  "untagged": 362,
+  "per_state": {
+   "Punjab": 12,
+   "Telangana": 6,
+   "Tripura": 5,
+   "Gujarat": 2,
+   "Karnataka": 4,
+   "Delhi": 14,
+   "Madhya Pradesh": 4,
+   "Nagaland": 6,
+   "Rajasthan": 2,
+   "Kerala": 6,
+   "West Bengal": 4,
+   "Maharashtra": 6,
+   "Haryana": 3,
+   "Meghalaya": 3,
+   "Bihar": 1,
+   "Jammu & Kashmir": 3
+  }
  }
 }
