@@ -484,5 +484,27 @@
    "Bihar": 1,
    "Jammu & Kashmir": 3
   }
+ },
+ "2026-12-04": {
+  "headlines": 466,
+  "untagged": 399,
+  "per_state": {
+   "Telangana": 3,
+   "Tamil Nadu": 5,
+   "Delhi": 9,
+   "Jammu & Kashmir": 8,
+   "Maharashtra": 5,
+   "West Bengal": 1,
+   "Karnataka": 7,
+   "Nagaland": 7,
+   "Assam": 3,
+   "Kerala": 10,
+   "Bihar": 3,
+   "Odisha": 3,
+   "Haryana": 4,
+   "Andhra Pradesh": 1,
+   "Arunachal Pradesh": 2,
+   "Uttar Pradesh": 1
+  }
  }
 }
