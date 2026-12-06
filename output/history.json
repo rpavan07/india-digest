@@ -511,5 +511,33 @@
   "headlines": 0,
   "untagged": 0,
   "per_state": {}
+ },
+ "2026-12-06": {
+  "headlines": 454,
+  "untagged": 350,
+  "per_state": {
+   "Uttar Pradesh": 4,
+   "Delhi": 16,
+   "Uttarakhand": 2,
+   "Jammu & Kashmir": 6,
+   "Maharashtra": 11,
+   "Karnataka": 14,
+   "Telangana": 8,
+   "Arunachal Pradesh": 1,
+   "Rajasthan": 2,
+   "Haryana": 4,
+   "Tamil Nadu": 6,
+   "Kerala": 9,
+   "Odisha": 10,
+   "Assam": 2,
+   "Gujarat": 5,
+   "Ladakh": 3,
+   "Bihar": 2,
+   "West Bengal": 1,
+   "Manipur": 2,
+   "Sikkim": 1,
+   "Goa": 1,
+   "Punjab": 2
+  }
  }
 }
