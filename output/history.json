@@ -539,5 +539,32 @@
    "Goa": 1,
    "Punjab": 2
   }
+ },
+ "2026-12-07": {
+  "headlines": 447,
+  "untagged": 329,
+  "per_state": {
+   "Kerala": 10,
+   "Bihar": 5,
+   "Arunachal Pradesh": 8,
+   "Madhya Pradesh": 2,
+   "Karnataka": 13,
+   "Telangana": 13,
+   "Goa": 6,
+   "Maharashtra": 15,
+   "Jammu & Kashmir": 10,
+   "Delhi": 13,
+   "Tamil Nadu": 8,
+   "Andhra Pradesh": 1,
+   "Uttar Pradesh": 5,
+   "Punjab": 4,
+   "Manipur": 2,
+   "Ladakh": 4,
+   "Gujarat": 4,
+   "West Bengal": 1,
+   "Assam": 2,
+   "Haryana": 2,
+   "Odisha": 4
+  }
  }
 }
