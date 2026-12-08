@@ -566,5 +566,32 @@
    "Haryana": 2,
    "Odisha": 4
   }
+ },
+ "2026-12-08": {
+  "headlines": 442,
+  "untagged": 327,
+  "per_state": {
+   "Karnataka": 13,
+   "Punjab": 9,
+   "Tamil Nadu": 5,
+   "Telangana": 10,
+   "Andhra Pradesh": 1,
+   "Arunachal Pradesh": 5,
+   "Bihar": 9,
+   "Goa": 5,
+   "Delhi": 25,
+   "Rajasthan": 4,
+   "Madhya Pradesh": 5,
+   "Kerala": 5,
+   "Haryana": 1,
+   "Maharashtra": 10,
+   "Jammu & Kashmir": 3,
+   "Ladakh": 6,
+   "Odisha": 5,
+   "Uttar Pradesh": 5,
+   "Gujarat": 1,
+   "Assam": 1,
+   "Manipur": 1
+  }
  }
 }
