@@ -593,5 +593,30 @@
    "Assam": 1,
    "Manipur": 1
   }
+ },
+ "2026-12-09": {
+  "headlines": 454,
+  "untagged": 361,
+  "per_state": {
+   "Bihar": 6,
+   "Assam": 7,
+   "Maharashtra": 10,
+   "Karnataka": 13,
+   "Goa": 4,
+   "Ladakh": 4,
+   "West Bengal": 3,
+   "Delhi": 16,
+   "Telangana": 8,
+   "Odisha": 5,
+   "Haryana": 3,
+   "Punjab": 5,
+   "Tamil Nadu": 6,
+   "Gujarat": 1,
+   "Jammu & Kashmir": 5,
+   "Uttar Pradesh": 2,
+   "Madhya Pradesh": 3,
+   "Arunachal Pradesh": 2,
+   "Kerala": 1
+  }
  }
 }
