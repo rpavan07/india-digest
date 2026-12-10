@@ -618,5 +618,32 @@
    "Arunachal Pradesh": 2,
    "Kerala": 1
   }
+ },
+ "2026-12-10": {
+  "headlines": 468,
+  "untagged": 364,
+  "per_state": {
+   "Bihar": 14,
+   "Nagaland": 1,
+   "Tamil Nadu": 6,
+   "Kerala": 10,
+   "Delhi": 32,
+   "Punjab": 8,
+   "Telangana": 3,
+   "Odisha": 1,
+   "Maharashtra": 7,
+   "West Bengal": 8,
+   "Karnataka": 5,
+   "Gujarat": 3,
+   "Himachal Pradesh": 1,
+   "Uttar Pradesh": 2,
+   "Arunachal Pradesh": 2,
+   "Andhra Pradesh": 2,
+   "Assam": 4,
+   "Chandigarh": 1,
+   "Rajasthan": 1,
+   "Jharkhand": 1,
+   "Madhya Pradesh": 1
+  }
  }
 }
