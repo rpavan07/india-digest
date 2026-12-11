@@ -645,5 +645,30 @@
    "Jharkhand": 1,
    "Madhya Pradesh": 1
   }
+ },
+ "2026-12-11": {
+  "headlines": 439,
+  "untagged": 336,
+  "per_state": {
+   "Arunachal Pradesh": 1,
+   "Uttar Pradesh": 3,
+   "Delhi": 37,
+   "Maharashtra": 13,
+   "Gujarat": 2,
+   "West Bengal": 5,
+   "Andhra Pradesh": 1,
+   "Chandigarh": 1,
+   "Rajasthan": 1,
+   "Kerala": 8,
+   "Punjab": 3,
+   "Tamil Nadu": 4,
+   "Karnataka": 9,
+   "Telangana": 6,
+   "Bihar": 6,
+   "Jammu & Kashmir": 2,
+   "Manipur": 5,
+   "Nagaland": 1,
+   "Uttarakhand": 1
+  }
  }
 }
