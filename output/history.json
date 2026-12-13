@@ -693,5 +693,29 @@
    "Uttarakhand": 1,
    "Odisha": 6
   }
+ },
+ "2026-12-13": {
+  "headlines": 381,
+  "untagged": 297,
+  "per_state": {
+   "Jammu & Kashmir": 11,
+   "Bihar": 11,
+   "Tamil Nadu": 9,
+   "Delhi": 6,
+   "Gujarat": 5,
+   "Kerala": 13,
+   "Telangana": 7,
+   "Haryana": 3,
+   "Ladakh": 1,
+   "Maharashtra": 7,
+   "Karnataka": 2,
+   "Arunachal Pradesh": 3,
+   "Andhra Pradesh": 1,
+   "Punjab": 6,
+   "Jharkhand": 4,
+   "Odisha": 1,
+   "Himachal Pradesh": 1,
+   "Uttar Pradesh": 1
+  }
  }
 }
