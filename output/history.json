@@ -689,27 +689,30 @@
   }
  },
  "2026-12-16": {
-  "headlines": 455,
-  "untagged": 339,
+  "headlines": 447,
+  "untagged": 326,
   "per_state": {
-   "Bihar": 6,
-   "Karnataka": 22,
-   "Telangana": 6,
-   "West Bengal": 1,
-   "Maharashtra": 16,
+   "Delhi": 27,
+   "Maharashtra": 19,
+   "Bihar": 4,
+   "Karnataka": 21,
+   "Uttarakhand": 3,
    "Tamil Nadu": 7,
-   "Gujarat": 5,
-   "Delhi": 22,
-   "Rajasthan": 5,
-   "Assam": 2,
-   "Kerala": 10,
    "Chhattisgarh": 4,
-   "Jammu & Kashmir": 14,
-   "Punjab": 6,
+   "Chandigarh": 4,
+   "Jammu & Kashmir": 7,
+   "Gujarat": 8,
+   "Kerala": 8,
+   "Punjab": 4,
    "Haryana": 1,
-   "Chandigarh": 1,
+   "Andhra Pradesh": 1,
+   "Arunachal Pradesh": 1,
    "Uttar Pradesh": 1,
-   "Andhra Pradesh": 1
+   "West Bengal": 2,
+   "Telangana": 2,
+   "Puducherry": 2,
+   "Rajasthan": 1,
+   "Assam": 1
   }
  }
 }
