@@ -1,32 +1,4 @@
 {
- "2026-11-15": {
-  "headlines": 444,
-  "untagged": 326,
-  "per_state": {
-   "Bihar": 1,
-   "Telangana": 7,
-   "Delhi": 17,
-   "Tamil Nadu": 8,
-   "Maharashtra": 11,
-   "Punjab": 13,
-   "Andhra Pradesh": 1,
-   "Arunachal Pradesh": 5,
-   "Kerala": 9,
-   "Karnataka": 27,
-   "Jammu & Kashmir": 3,
-   "Assam": 5,
-   "Odisha": 3,
-   "Madhya Pradesh": 2,
-   "Uttar Pradesh": 2,
-   "Manipur": 4,
-   "Uttarakhand": 3,
-   "Rajasthan": 4,
-   "Himachal Pradesh": 1,
-   "Goa": 1,
-   "Gujarat": 1,
-   "Mizoram": 1
-  }
- },
  "2026-11-16": {
   "headlines": 0,
   "untagged": 0,
@@ -713,6 +685,34 @@
    "Puducherry": 2,
    "Rajasthan": 1,
    "Assam": 1
+  }
+ },
+ "2026-12-17": {
+  "headlines": 413,
+  "untagged": 277,
+  "per_state": {
+   "Karnataka": 24,
+   "Gujarat": 4,
+   "West Bengal": 5,
+   "Rajasthan": 5,
+   "Tamil Nadu": 5,
+   "Delhi": 37,
+   "Chhattisgarh": 7,
+   "Puducherry": 4,
+   "Chandigarh": 2,
+   "Haryana": 5,
+   "Punjab": 9,
+   "Uttar Pradesh": 3,
+   "Bihar": 4,
+   "Maharashtra": 13,
+   "Kerala": 6,
+   "Jammu & Kashmir": 11,
+   "Ladakh": 1,
+   "Assam": 1,
+   "Madhya Pradesh": 3,
+   "Arunachal Pradesh": 3,
+   "Manipur": 1,
+   "Telangana": 1
   }
  }
 }
